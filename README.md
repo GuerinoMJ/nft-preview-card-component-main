@@ -5,7 +5,7 @@ Este é um projeto simples e visual feito para treinar front-end.
 ## 🌐 Acesse o projeto online
 
 Veja o projeto funcionando aqui:  
-👉 [https://guerinomj.github.io/nft-preview-card-component-main/](https://guerinomj.github.io/nft-preview-card-component-main/)
+👉 <a href="https://guerinomj.github.io/nft-preview-card-component-main/" target="_blank" rel="noopener noreferrer">Veja o projeto</a>
 
 ## 🚀 Tecnologias usadas
 
